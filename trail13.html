@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#f3c56b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>שביל עלי הזהב</title>
+<link rel="manifest" href="./trail13.webmanifest">
+<link rel="apple-touch-icon" href="./assets/art2d/icon_512.png">
+<style>body #start{background:linear-gradient(270deg,#261327dd,#0000 75%),url(assets/t13/title_bg.webp) 50%/cover}#start h1{font-size:clamp(24px,5vw,42px)}#start p{font-size:clamp(16px,2.6vw,21px)}#end{background:linear-gradient(#24122933,#241229cc);justify-content:flex-end;gap:8px}#end button{padding:10px 22px;font-size:20px}#againBtn{background:#fff4db}@media (max-height:400px){#start{gap:6px}#start p,#start h1{max-width:58%}#end h1{font-size:26px}}#start,#end{padding-inline:max(6%,env(safe-area-inset-right)) max(6%,env(safe-area-inset-left));box-sizing:border-box}#startBtn:disabled{opacity:.55}#tapCue,#recover{top:calc(env(safe-area-inset-top) + 38px);color:#402202;pointer-events:none;z-index:6;background:#ffdb64;border-radius:24px;padding:6px 16px;position:fixed;left:50%;transform:translate(-50%);box-shadow:0 0 24px gold}@media (max-height:360px){body #start{gap:4px}#start button{padding:6px 24px}}</style>
+  <script type="module" crossorigin src="./assets/trail13-OXsezCC1.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-BnyTyFZV.js">
+  <link rel="modulepreload" crossorigin href="./assets/preload-helper-DVGy2Y_0.js">
+  <link rel="stylesheet" crossorigin href="./assets/hud-WHjOqSCM.css">
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div id="hud" hidden>
+	<div id="leaves">🍂 <span id="leafCount">0</span>/<span id="total"></span></div>
+	<div id="stars">⭐ <span id="starCount">0</span></div>
+</div>
+<div id="leafPop" hidden><div id="leafWord"></div></div>
+<div id="pad" hidden>
+	<div class="grp"><button id="bL" class="pb">◀</button><button id="bR" class="pb">▶</button></div>
+	<button id="bJ" class="pb jump">⬆</button>
+</div>
+<div id="fade"></div>
+<div id="start" class="panel">
+	<h1>שביל עלי הזהב</h1>
+	<p>גררי לכיוון העלה הזהוב. כשמופיע אור, געי לקפיצה. כמה עלים תמצאי בדרך לעץ הזהב?</p>
+	<progress id="progress" value="0" max="1"></progress><button disabled id="startBtn">מתחילים</button>
+	<div id="loadMsg"></div>
+</div>
+<div id="end" class="panel" hidden>
+	<h1>מזל טוב מעין אמונה!</h1>
+	<p id="endScore"></p>
+	<div><button id="cardBtn">גלויה למזכרת</button> <button id="againBtn">שוב</button></div>
+</div>
+<div id="rotate" class="panel"><h1>סובבו את הטלפון לרוחב</h1></div>
+<video id="finale" playsinline preload="none" hidden></video>
+<div id="tapCue" hidden>געי לקפיצה ↑</div><div id="recover" hidden>מחזירים את המשחק…</div>
+</body>
+</html>

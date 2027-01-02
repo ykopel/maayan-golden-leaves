@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#f3c56b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>דוגמית: שביל בתלת-ממד</title>
+  <script type="module" crossorigin src="./assets/trail5-BJkyq1C9.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-BnyTyFZV.js">
+  <link rel="modulepreload" crossorigin href="./assets/meshopt_decoder.module-Ci1Jf1L2.js">
+  <link rel="modulepreload" crossorigin href="./assets/HDRLoader-Disdd2v9.js">
+  <link rel="stylesheet" crossorigin href="./assets/hud-WHjOqSCM.css">
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div id="hud" hidden>
+	<div id="leaves">🍂 <span id="leafCount">0</span>/3</div>
+	<div id="stars">⭐ <span id="starCount">0</span></div>
+</div>
+<div id="leafPop" hidden><div id="leafWord"></div></div>
+<div id="pad" hidden>
+	<div class="grp"><button id="bL" class="pb">◀</button><button id="bR" class="pb">▶</button></div>
+	<button id="bJ" class="pb jump">⬆</button>
+</div>
+<div id="fade"></div>
+<div id="start" class="panel">
+	<h1>דוגמית 5: עפיפון</h1>
+	<p>חץ למעלה קדימה, חיצים לצדדים, רווח לקפיצה. בטלפון: מקל שליטה</p>
+	<button id="startBtn">מתחילים</button>
+	<div id="loadMsg"></div>
+</div>
+<div id="end" class="panel" hidden>
+	<h1>סוף הדוגמית</h1>
+	<p id="endScore"></p>
+	<button id="againBtn">שוב</button>
+</div>
+<div id="rotate" class="panel"><h1>סובבו את הטלפון לרוחב</h1></div>
+<video id="finale" playsinline preload="none" hidden></video>
+</body>
+</html>

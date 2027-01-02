@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#f3c56b">
+<meta name="mobile-web-app-capable" content="yes">
+<title>שביל עלי הזהב</title>
+<link rel="manifest" href="./trail14.webmanifest">
+<link rel="apple-touch-icon" href="./assets/ux/icon_512.png">
+<link rel="icon" href="./assets/ux/icon_192.png">
+<meta property="og:title" content="שביל עלי הזהב">
+<meta property="og:image" content="https://ykopel.github.io/maayan-golden-leaves/assets/ux/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+  <script type="module" crossorigin src="./assets/trail14-Ba4WyXWa.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-BnyTyFZV.js">
+  <link rel="modulepreload" crossorigin href="./assets/preload-helper-DVGy2Y_0.js">
+  <link rel="stylesheet" crossorigin href="./assets/trail14-C83vQB_J.css">
+</head>
+<body>
+<canvas id="gl"></canvas>
+<img hidden id="photoFrame" alt="">
+<button hidden id="photo">שמירת גלויה</button>
+<button hidden id="retry" onclick="location.reload()">טעינה חוזרת ↻</button>
+<button hidden id="mute" aria-label="השתקת הצליל" aria-pressed="false"></button>
+<div id="hud" hidden>
+	<div id="leaves"><bdi dir="ltr"><span id="leafCount">0</span>/<span id="total"></span></bdi></div>
+	<div id="stars"><span id="starCount">0</span> <span id="flowers"></span></div>
+</div>
+<div id="leafPop" hidden><div id="leafWord"></div></div>
+<div id="pad" hidden>
+	<div class="grp"><button id="bL" class="pb">◀</button><button id="bR" class="pb">▶</button></div>
+	<button id="bJ" class="pb jump">⬆</button>
+</div>
+<div id="fade"></div>
+<div id="start" class="panel">
+	<h1>שביל עלי הזהב</h1>
+	<p>גררי לכיוון העלה הזהוב. כשמופיע אור, געי לקפיצה. כמה עלים תמצאי בדרך לעץ הזהב?</p>
+	<div id="loadBar" role="progressbar" aria-label="טעינה"><i><b id="progress"></b></i></div><button disabled id="startBtn">קדימה</button>
+	<div id="loadMsg"></div>
+</div>
+<div id="end" class="panel" hidden>
+	<div class="card"><h1>מזל טוב, מעין אמונה!</h1>
+	<p id="endScore"></p>
+	<div><button id="cardBtn">גלויה למזכרת</button> <button id="againBtn">שוב</button></div></div>
+</div>
+<div id="rotate" class="panel"><h1>סובבי את הטלפון לרוחב</h1></div>
+<video id="finale" playsinline preload="none" hidden></video>
+<div id="tapCue" hidden>געי לקפיצה ↑</div><div id="recover" hidden>המשחק חוזר…</div>
+</body>
+</html>

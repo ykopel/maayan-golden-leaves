@@ -1,0 +1,9 @@
+{
+  "name": "מעין אמונה · שביל עלי הזהב",
+  "short_name": "עלי הזהב",
+  "lang": "he", "dir": "rtl",
+  "start_url": "./trail18.html", "scope": "./",
+  "display": "fullscreen", "orientation": "landscape",
+  "theme_color": "#f3c56b", "background_color": "#372131",
+  "icons": [{"src":"./assets/ux/icon_192.png","sizes":"192x192","type":"image/png"},{"src":"./assets/ux/icon_512.png","sizes":"512x512","type":"image/png"}]
+}
